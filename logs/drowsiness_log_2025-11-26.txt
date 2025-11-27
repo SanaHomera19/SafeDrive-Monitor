@@ -1,0 +1,16 @@
+2025-11-26 22:25:21,834 - INFO - System Started - Webcam Active
+2025-11-26 22:25:36,763 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:25:40,288 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:25:45,672 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:25:52,213 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:25:52,213 - INFO - \u26a0 Alarm Triggered - Driver Drowsy \u26a0
+2025-11-26 22:46:20,489 - INFO - System Started - Webcam Active
+2025-11-26 22:49:09,406 - INFO - System Started - Webcam Active
+2025-11-26 22:49:26,410 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:49:46,449 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:49:50,603 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:49:54,460 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:49:54,472 - INFO - \u26a0 Alarm Triggered - Driver Drowsy \u26a0
+2025-11-26 22:52:46,495 - INFO - System Started - Webcam Active
+2025-11-26 22:52:59,619 - INFO - Drowsiness Detected - Score: 15
+2025-11-26 22:53:03,792 - INFO - Drowsiness Detected - Score: 15

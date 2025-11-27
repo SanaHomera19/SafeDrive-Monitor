@@ -1,0 +1,70 @@
+2025-11-27 09:52:32,843 - INFO - DriveSafe AI Started
+2025-11-27 09:52:46,166 - INFO - Drowsiness detected
+2025-11-27 09:52:48,537 - INFO - Drowsiness detected
+2025-11-27 09:52:50,952 - INFO - Drowsiness detected
+2025-11-27 09:52:53,346 - INFO - Drowsiness detected
+2025-11-27 09:52:53,362 - INFO - ALARM TRIGGERED
+2025-11-27 09:52:57,384 - INFO - Drowsiness detected
+2025-11-27 09:53:29,918 - INFO - Drowsiness detected
+2025-11-27 09:53:39,047 - INFO - Drowsiness detected
+2025-11-27 09:53:41,373 - INFO - Drowsiness detected
+2025-11-27 09:53:44,197 - INFO - Drowsiness detected
+2025-11-27 09:53:46,765 - INFO - Drowsiness detected
+2025-11-27 09:53:49,183 - INFO - Drowsiness detected
+2025-11-27 09:53:51,858 - INFO - Drowsiness detected
+2025-11-27 09:55:43,997 - INFO - DriveSafe AI Started
+2025-11-27 09:55:54,323 - INFO - Drowsiness detected
+2025-11-27 09:55:57,422 - INFO - Drowsiness detected
+2025-11-27 09:56:00,067 - INFO - Drowsiness detected
+2025-11-27 09:56:02,973 - INFO - Drowsiness detected
+2025-11-27 09:56:02,975 - INFO - ALARM TRIGGERED
+2025-11-27 10:10:00,339 - INFO - DriveSafe AI Started
+2025-11-27 10:10:11,997 - INFO - Drowsiness detected
+2025-11-27 10:10:14,673 - INFO - Drowsiness detected
+2025-11-27 10:10:17,245 - INFO - Drowsiness detected
+2025-11-27 10:10:19,847 - INFO - Drowsiness detected
+2025-11-27 10:10:19,848 - INFO - ALARM TRIGGERED
+2025-11-27 10:10:29,590 - INFO - Drowsiness detected
+2025-11-27 10:11:09,084 - INFO - DriveSafe AI Started
+2025-11-27 10:11:26,660 - INFO - Drowsiness detected
+2025-11-27 10:11:29,477 - INFO - Drowsiness detected
+2025-11-27 10:11:33,697 - INFO - Drowsiness detected
+2025-11-27 10:11:36,743 - INFO - Drowsiness detected
+2025-11-27 10:11:36,745 - INFO - ALARM TRIGGERED
+2025-11-27 10:15:34,659 - INFO - DriveSafe AI Started
+2025-11-27 10:15:47,679 - INFO - Drowsiness detected
+2025-11-27 10:15:50,603 - INFO - Drowsiness detected
+2025-11-27 10:15:53,343 - INFO - Drowsiness detected
+2025-11-27 10:15:56,162 - INFO - Drowsiness detected
+2025-11-27 10:15:56,163 - INFO - ALARM TRIGGERED
+2025-11-27 10:18:27,467 - INFO - DriveSafe AI Started
+2025-11-27 10:18:45,363 - INFO - Drowsiness detected
+2025-11-27 10:18:48,038 - INFO - Drowsiness detected
+2025-11-27 10:18:50,809 - INFO - Drowsiness detected
+2025-11-27 10:18:53,462 - INFO - Drowsiness detected
+2025-11-27 10:18:53,463 - INFO - ALARM TRIGGERED
+2025-11-27 10:20:53,346 - INFO - DriveSafe AI Started
+2025-11-27 10:21:07,090 - INFO - Drowsiness detected
+2025-11-27 10:21:10,193 - INFO - Drowsiness detected
+2025-11-27 10:21:19,715 - INFO - Drowsiness detected
+2025-11-27 10:21:22,117 - INFO - Drowsiness detected
+2025-11-27 10:21:22,118 - INFO - ALARM TRIGGERED
+2025-11-27 10:23:49,088 - INFO - DriveSafe AI Started
+2025-11-27 10:24:03,964 - INFO - Drowsiness Detected
+2025-11-27 10:24:10,226 - INFO - Drowsiness Detected
+2025-11-27 10:24:16,363 - INFO - Drowsiness Detected
+2025-11-27 10:24:22,905 - INFO - Drowsiness Detected
+2025-11-27 10:24:22,906 - INFO - ALARM TRIGGERED
+2025-11-27 10:27:36,881 - INFO - DriveSafe AI Started
+2025-11-27 10:27:53,339 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:36:57,187 - INFO - DriveSafe AI Started
+2025-11-27 10:37:10,769 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:13,878 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:18,043 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:21,338 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:21,350 - INFO - \U0001f6a8 ALARM TRIGGERED
+2025-11-27 10:37:35,813 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:38,142 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:40,271 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:42,198 - INFO - \u26a0 DROWSINESS DETECTED
+2025-11-27 10:37:43,839 - INFO - \u26a0 DROWSINESS DETECTED
